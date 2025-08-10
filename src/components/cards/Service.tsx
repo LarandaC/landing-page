@@ -1,0 +1,21 @@
+import { Paragraph } from "../shared/Paragrahp";
+
+interface ServiceProps {
+  title: string;
+  description: string;
+  icon: React.ReactNode;
+}
+
+export const Service = ({ title, description, icon }: ServiceProps) => {
+  return (
+    <div className="p-5 sm:p-6 lg:p-8 rounded-3xl border border-box-border bg-box shadow-lg shadow-box-shadow relative overflow-hidden text-center">
+      <div className="rounded-xl bg-body p-3 text-heading-1 w-max relative mx-auto">
+        {icon}
+      </div>
+      <div className="mt-6 space-y-4 relative">
+        <h2 className="text-xl font-semibold text-heading-2"> {title}</h2>
+        <Paragraph> {description}</Paragraph>
+      </div>
+    </div>
+  );
+};
