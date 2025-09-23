@@ -4,10 +4,10 @@ import { NavItem } from "../shared/NavItem";
 import { BtnLink } from "../shared/BtnLink";
 
 export const navItems = [
-  { href: "#", text: "Home" },
-  { href: "#services", text: "Services" },
-  { href: "#about-us", text: "About us" },
-  { href: "#pricing", text: "Pricing" },
+  { href: "#", text: "Inicio" },
+  { href: "#services", text: "Servicios" },
+  { href: "#about-us", text: "Sobre nosotros" },
+  { href: "#pricing", text: "Precios" },
 ];
 
 export const Navbar = () => {
@@ -37,7 +37,7 @@ export const Navbar = () => {
               ))}
             </ul>
             <div className="lg:min-w-max flex items-center sm:w-max w-full pb-6 lg:pb-0 border-b border-box-border lg:border-0 py-0 lg:px-0">
-              <BtnLink text="Get Started" href="#cta" className="" />
+              <BtnLink text="Comienza ahora" href="#cta" className="" />
             </div>
           </div>
         </nav>

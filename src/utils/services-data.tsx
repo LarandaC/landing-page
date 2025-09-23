@@ -1,7 +1,7 @@
 export const services = [
   {
-    title: "Intelligent Automation",
-    description: "Streamline processes and reduce manual tasks.",
+    title: "Automatización Inteligente",
+    description: "Optimiza procesos y reduce tareas manuales.",
     icon: (
       <svg
         xmlns="http://www.w3.org/2000/svg"
@@ -20,8 +20,9 @@ export const services = [
     ),
   },
   {
-    title: "Real-Time Analytics",
-    description: "Gain actionable insights as events unfold.",
+    title: "Analítica en Tiempo Real",
+    description:
+      "Obtén insights accionables a medida que los eventos se desarrollan.",
     icon: (
       <svg
         xmlns="http://www.w3.org/2000/svg"
@@ -40,8 +41,8 @@ export const services = [
     ),
   },
   {
-    title: "Predictive Insights",
-    description: " Anticipate trends and mitigate risks before they occur.",
+    title: "Visión anticipada",
+    description: "Anticipa tendencias y mitiga riesgos antes de que ocurran.",
     icon: (
       <svg
         xmlns="http://www.w3.org/2000/svg"
