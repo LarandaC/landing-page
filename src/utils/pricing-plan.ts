@@ -1,28 +1,32 @@
 export const pricingPlans = [
   {
-    title: "Basic",
-    price: "$19/month",
-    features: ["Access to basic features", "Email support", "Community access"],
+    title: "Básico",
+    price: "$19/mes",
+    features: [
+      "Acceso a funciones básicas",
+      "Soporte por correo electrónico",
+      "Acceso a la comunidad",
+    ],
   },
   {
     title: "Pro",
-    price: "$49/month",
+    price: "$49/mes",
     features: [
-      "Access to all features",
-      "Priority email support",
-      "Community access",
-      "Monthly webinars",
+      "Acceso a todas las funciones",
+      "Soporte prioritario por correo",
+      "Acceso a la comunidad",
+      "Webinars mensuales",
     ],
     bestValue: true,
   },
   {
     title: "Enterprise",
-    price: "$99/month",
+    price: "$99/mes",
     features: [
-      "All Pro features",
-      "Dedicated account manager",
-      "Custom integrations",
-      "24/7 support",
+      "Todas las funciones Pro",
+      "Gerente de cuenta dedicado",
+      "Integraciones personalizadas",
+      "Soporte 24/7",
     ],
   },
 ];

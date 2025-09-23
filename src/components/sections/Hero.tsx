@@ -17,15 +17,15 @@ export const Hero = () => {
         </div>
         <div className="relative flex flex-col items-center text-center lg:text-left lg:py-8 lg:items-start lg:max-w-none max-w-3xl mx-auto lg:mx-0 lg;flex-1 lg:w-1/2">
           <h1 className="text-heading-1 text-3xl sm:text-4xl md:text-5xl xl:text-6xl font-bold">
-            Empower Your Business {""}
+            Potencia tu negocio {""}
             <span className="text-transparent bg-clip-text color-gradient ">
-              With AI
+              con IA
             </span>
           </h1>
           <Paragraph className="mt-8">
-            Our AI SaaS platform streamlines your workflow, automates repetitive
-            tasks, and delivers actionable insights to help your business grow
-            faster and smarter.
+            Esta plataforma SaaS de inteligencia artificial optimiza tu flujo de
+            trabajo, automatiza tareas repetitivas y ofrece insights accionables
+            para que tu negocio crezca más rápido y de forma más inteligente.
           </Paragraph>
           <div className="mt-10 w-full flex max-w-md mx-auto lg:mx-0">
             <div className="flex sm:flex-row flex-col gap-5 w-full">
@@ -39,11 +39,11 @@ export const Hero = () => {
                 </span>
                 <input
                   type="email"
-                  placeholder="JohnDoe@gmail.com"
+                  placeholder="johndoe@gmail.com"
                   className="w-full py-3 outline-none bg-transparent"
                 />
                 <Button className="min-w-max text-white">
-                  <span className="sm:flex relative z-[5]">Get Started</span>
+                  <span className="sm:flex relative z-[5]">Comienza ahora</span>
                 </Button>
               </form>
             </div>
